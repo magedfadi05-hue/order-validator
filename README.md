@@ -1,6 +1,6 @@
 # Order Validator
 
-A small Python tool that validates Nile Gadgets text-based orders against business rules, rejects invalid records with readable reasons without crashing, and prints a summary report[cite: 4, 5, 6].
+A small Python tool that validates Nile Gadgets text-based orders against business rules, rejects invalid records with readable reasons without crashing, and prints a summary report.
 
 ## How to Run
 
@@ -24,18 +24,18 @@ Rejected details:
   - B006: missing field 'price'
   - B007: Invalid price=-10.0 for order B007
   - B008: Invalid status='refunded' for order B008
-```[cite: 14]
+```
 
 ## Files
 
-* `validator.py`: Defines `ALLOWED_STATUSES`, `validate_order`, `classify_order`, and `summarize`[cite: 5].
-* `main.py`: Runs the sample orders through `validator` with `ValueError` and `KeyError` handling and prints the report[cite: 6].
-* `checks.py`: Runs hand-checked verification tests against `validator`[cite: 6].
-* `README.md`: Documents usage, expected output, project files, and debugging notes[cite: 7].
-* `.gitignore`: Excludes `__pycache__/`, `.venv/`, and `.env` from Git[cite: 6].
+* `validator.py`: Defines `ALLOWED_STATUSES`, `validate_order`, `classify_order`, and `summarize`.
+* `main.py`: Runs the sample orders through `validator` with `ValueError` and `KeyError` handling and prints the report.
+* `checks.py`: Runs hand-checked verification tests against `validator`.
+* `README.md`: Documents usage, expected output, project files, and debugging notes.
+* `.gitignore`: Excludes `__pycache__/`, `.venv/`, and `.env` from Git.
 
 ## Debugging Note
 
-While running `main.py` in VS Code PowerShell, `python main.py` failed with an alias error and `git` was not recognized in the terminal output[cite: 13, 15]. Checking the terminal traceback and path results showed that `py` worked for Python and Git was not yet installed[cite: 14, 17, 18]. Installing Git via `winget` and restarting VS Code resolved the command lookup[cite: 18, 19].
+While running `main.py` in VS Code PowerShell, `python main.py` failed with an alias error and `git` was not recognized in the terminal output. Checking the terminal traceback and path results showed that `py` worked for Python and Git was not yet installed. Installing Git via `winget` and restarting VS Code resolved the command lookup.
 
-An AI assistant was used to explain steps and error messages while building this assignment[cite: 7].
+An AI assistant was used to explain steps and error messages while building this assignment.
